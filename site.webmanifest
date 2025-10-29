@@ -1,0 +1,20 @@
+{
+    "name": "SearchHub | OSINT & Database Search Tool - Discord, FiveM, Email, IP, Snusbase",
+    "short_name": "SearchHub",
+    "description": "SearchHub is an all-in-one OSINT platform to explore and search data from Discord, FiveM, emails, IPs, Snusbase, and more. Investigate everything in real-time with powerful search tools.",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#0D1117",
+    "theme_color": "#0D1117",
+    "icons": [
+        {
+            "src": "/favicon.ico",
+            "sizes": "256x256",
+            "type": "image/x-icon"
+        }
+    ],
+    "lang": "en",
+    "dir": "ltr"
+}
